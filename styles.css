@@ -1,0 +1,163 @@
+.vc-ui-tabs {
+    gap: 16px;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: 12px;
+}
+
+.vc-ui-tab {
+    border-bottom: 2px solid transparent;
+    color: var(--interactive-normal);
+    cursor: pointer;
+    padding-bottom: 8px;
+}
+
+.vc-ui-tab:hover {
+    color: var(--interactive-hover);
+}
+
+.vc-ui-selected {
+    color: var(--interactive-active);
+    border-bottom-color: var(--brand-500);
+}
+
+.vc-ui-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+
+.vc-ui-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-ui-section-title {
+    color: var(--header-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.vc-ui-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.vc-ui-field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--background-secondary);
+    border-left: 3px solid transparent;
+    min-width: 0;
+}
+
+.vc-ui-warn {
+    border-left-color: var(--status-warning, #f0b232);
+}
+
+.vc-ui-label {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.vc-ui-value {
+    color: var(--text-normal);
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+
+.vc-ui-meter {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.vc-ui-meter-head {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vc-ui-meter-track {
+    height: 8px;
+    border-radius: 4px;
+    background: var(--background-modifier-accent);
+    overflow: hidden;
+}
+
+.vc-ui-meter-fill {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--brand-500);
+    transition: width 0.3s ease;
+}
+
+.vc-ui-full {
+    background: var(--status-danger, #da373c);
+}
+
+.vc-ui-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vc-ui-chip {
+    padding: 3px 8px;
+    border-radius: 12px;
+    background: var(--background-secondary);
+    color: var(--text-normal);
+    font-size: 12px;
+}
+
+.vc-ui-note {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-style: italic;
+}
+
+.vc-ui-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-ui-role-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.vc-ui-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-ui-role-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.vc-ui-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vc-ui-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
